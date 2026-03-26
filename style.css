@@ -1,0 +1,9 @@
+body {font-family: Arial;margin:0;}
+header {background:#0077b6;color:white;padding:10px;text-align:center;}
+nav a {margin:10px;color:white;text-decoration:none;}
+.slider img {width:100%;height:400px;}
+.card {width:300px;display:inline-block;margin:20px;border:1px solid #ccc;transition:0.3s;}
+.card:hover {transform:scale(1.05);}
+table {width:80%;margin:auto;border-collapse:collapse;}
+table, th, td {border:1px solid black;padding:10px;}
+form {width:50%;margin:auto;}
